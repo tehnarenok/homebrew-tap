@@ -6,23 +6,23 @@ class Moxyd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.0/moxyd-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "69623d26011794f64d530bd968f1e5105c3c9a36bd9c054f9530ae2ad9583395"
+      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.1/moxyd-0.1.1-aarch64-apple-darwin.tar.gz"
+      sha256 "d4ef0b4a9ba03c389050346cbe89127ea5fad9fb4786a28284755a24592268f3"
     end
     on_intel do
-      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.0/moxyd-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "239507fd1ca4da07eb9fe2392aed5ddf44bc80abba2af4705eca874924521f67"
+      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.1/moxyd-0.1.1-x86_64-apple-darwin.tar.gz"
+      sha256 "7d2d2f3dfae8dc25e13c600afc5d1e003535640f8de5247562e3d90e58f3149a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.0/moxyd-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e066300dcc6b4a69380db87ce5c3e7e1eb2a3fe5153312a246ecf85a63ae8ecd"
+      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.1/moxyd-0.1.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "eb37ea0998b94df26490cdf58b5e22c685857ecc63684c32f265fe4460590307"
     end
     on_intel do
-      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.0/moxyd-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f91cedd731cead30a1afa2c56d6d871cd20f56b99559f1e07c16487a5af14499"
+      url "https://github.com/tehnarenok/moxyd/releases/download/v0.1.1/moxyd-0.1.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9ca1fe3ecf51b65a2762ded4be3899e9576d4993351b7ad5b4f7999c507848e3"
     end
   end
 
